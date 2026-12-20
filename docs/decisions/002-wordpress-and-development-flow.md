@@ -1,11 +1,11 @@
 # ADR 002 — WordPress delivery and repository boundaries
 
-Status: WordPress custom-theme direction accepted by maintainer; repository split and deployment workflow proposed, pending confirmation. Supersedes ADR 001's Astro-only delivery recommendation. Retain its SEO and performance goals.
+Status: WordPress custom-theme direction accepted by maintainer; repository split and deployment workflow accepted by maintainer. Supersedes ADR 001's Astro-only delivery recommendation. Retain its SEO and performance goals.
 
 ## Architecture
 WordPress is a delivery and editorial adapter, not a dependency of the scientific engine. Custom PHP theme and content plugin; no page builder. Server-rendered HTML, full-page caching/CDN, selective loading of locally built web components, static specimen fallbacks, Pixelmate and optional analytics/SEO plugins. Preserve independent TypeScript packages and scientific tests.
 
-## Proposed repositories
+## Approved repository strategy
 - TheColorProject: umbrella documentation and cross-project planning.
 - tcp-core: pnpm monorepo for numerical packages, generators, visualization, web components, design tokens, playground and documentation.
 - tcp-website: private WordPress theme/content plugin and deployment configuration.
@@ -19,3 +19,6 @@ Sibling local checkouts in one IDE workspace. Local package links for developmen
 
 ## Open questions
 Inspect WP-Git-Sync for theme support, tag/commit pinning, artifacts, authentication, rollback and staging isolation. Choose registry, licenses, namespace, hosting and content import schema. No repositories or CI pipelines created by this decision.
+
+## Maintainer approval
+Repository split and development workflow approved. WP Git Installer improvements are tracked in https://github.com/soulsites/wp-git-installer/blob/main/ROADMAP.md . Start with core and website repositories; no deployment or implementation has been performed yet.
