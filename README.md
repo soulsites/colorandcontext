@@ -1,24 +1,20 @@
 # TheColorProject
 
-An open platform for computational color, perception and aesthetics.
+Working title; final brand pending.
+
+An open research initiative towards a mathematical, perceptual and compositional theory of color.
 
 ## Mission
-Make color theory tangible, useful and programmable for designers, architects, researchers and developers. Explore historical and modern theories through interactive visualizations; create practical tools; distribute reusable algorithms through libraries and integrations.
+Investigate which aesthetic relationships between colors can be formalized and which transformations preserve them. Inspired by the expressive structure of music theory, not by mapping sound frequencies to colors. ColorGen is the original geometric experiment: rotate and scale figures in CIELAB using Delta E76. Its geometric invariants are not yet established aesthetic invariants.
 
-## Principles
-Research-driven, designer-first, developer-friendly, AI-ready. Independent of WordPress. Distinguish mathematical regularity, perceived difference, harmony and preference. Treat new theories as hypotheses, not established facts.
+## Product
+- Atlas: scientific foundations, historical theories and interactive comparisons.
+- Studio: compose, analyze and transform chromatic intervals and structures.
+- Research Lab: reproducible experiments, competing models and human validation.
+- Developer Toolkit: independent TypeScript libraries and later Figma, REST and MCP adapters.
 
-## Product areas
-- Color Theory Atlas: interactive explanations and comparisons.
-- Color Studio: palettes, gradients, composition and design tokens.
-- Architectural Color: materials, lighting assumptions, area ratios and spatial context.
-- Generative Color: geometric and evolutionary generators.
-- Developer Toolkit: npm libraries, REST API, Figma and MCP integrations.
-- Research Lab: reproducible experiments and AI benchmarks.
+First release: color-space explorer, interval invariance laboratory and gamut-aware geometric composition tool. Distinguish distance, harmony, preference and accessibility.
 
-## First release
-3D color-space explorer, gamut-aware geometric palette generator, simultaneous contrast lab, area-weighted composition tool and design-system generator.
+See [roadmap](ROADMAP.md), [architecture](docs/ARCHITECTURE.md), [research agenda](research/AGENDA.md), [bibliography](research/BIBLIOGRAPHY.md), [styleguide](docs/STYLEGUIDE.md) and [agent instructions](AGENTS.md).
 
-See [roadmap](ROADMAP.md), [architecture](docs/ARCHITECTURE.md), [research agenda](research/AGENDA.md) and [agent instructions](AGENTS.md).
-
-Status: planning and foundation. No executable implementation yet. License and package namespace to be decided before public distribution. Existing ColorGen is a reference project, not a runtime dependency.
+Status: planning, no executable implementation yet. Scientific core independent of WordPress; website uses WordPress per ADR 002. License, brand and package namespace pending.
