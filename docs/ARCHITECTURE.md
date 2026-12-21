@@ -1,20 +1,22 @@
 # Architecture
 
-Proposed monorepo: TypeScript + pnpm workspaces, Vite, Three.js and Vitest. WebGPU only when justified by profiling.
+ADR 002 governs the accepted multi-repository architecture. The umbrella repository holds research and decisions; tcp-core is a standalone TypeScript/pnpm monorepo; tcp-website is the private WordPress delivery adapter. Repository and package names are provisional pending branding. Atlas content and integrations may later split out.
 
-- apps/studio, apps/documentation, apps/playground
-- packages/core: types, validation, serialization
-- packages/color-spaces: conversion and chromatic adaptation
-- packages/color-metrics: distance and contrast
-- packages/gamut: boundaries and mapping
-- packages/harmony: explicit geometric hypotheses
-- packages/perception: appearance and contextual models
-- packages/composition: area, adjacency and layout
-- packages/generators: optimization and design tokens
-- packages/visualization: rendering adapters
-- integrations/figma, integrations/rest-api, integrations/mcp-server
-- research/theories, experiments, datasets, benchmarks
+## Core modules
+- core: types, validation, serialization
+- color-spaces: conversions and adaptation
+- color-metrics: distance and contrast
+- gamut: boundaries and joint mapping
+- harmony: published baselines and explicitly experimental models
+- composition: directed intervals, geometry, distance matrices and aesthetic descriptors
+- transformations: rigid, perceptual and experimental harmony-preserving optimization
+- perception: appearance and contextual models
+- generators: constrained composition generation
+- visualization, web-components, design-tokens: adapters, not core dependencies
+- playground and documentation: Vite, Three.js where justified
 
-Dependencies point toward the core; UI and adapters never become core dependencies. Keep mathematical coordinates distinct from scene coordinates and display values. Preserve original and mapped colors. Use typed inputs, versioned JSON schemas and explicit errors. REST and MCP should wrap the same library functions, e.g. convert_color, compare_colors, generate_palette, analyze_composition. Figma consumes the same contracts. Avoid network calls in pure algorithms.
+Dependencies point toward the numerical core. Keep scene, mathematical and display coordinates distinct. Preserve requested and mapped colors; report constraint residuals and model versions. Version JSON schemas. Pure algorithms do not make network calls. REST, MCP and Figma wrap the same contracts.
 
-Testing: published reference vectors, seeded random tests, gamut invariants, round-trip tolerances, integration contract tests and visual regression. Architectural previews must disclose limitations of uncalibrated screens and material/light simulation. Decide package namespace, licensing and hosting before release.
+Website: custom PHP theme/content plugin, server-rendered HTML, cached delivery, static specimen fallback and selectively loaded components. See ADR 002 and STYLEGUIDE.md. Scientific content remains portable.
+
+Testing: reference vectors, seeded tests, round trips, gamut invariants, transformation residuals, integration contracts and visual regression. Empirical validation is distinct from numerical correctness. License, namespace and hosting pending.
