@@ -1,6 +1,6 @@
-# Architecture
+# Color & Context · Architecture
 
-ADR 002 governs the accepted multi-repository architecture. The umbrella repository holds research and decisions; tcp-core is a standalone TypeScript/pnpm monorepo; tcp-website is the private WordPress delivery adapter. Repository and package names are provisional pending branding. Atlas content and integrations may later split out.
+ADR 002 governs the accepted multi-repository architecture. The umbrella repository `soulsites/colorandcontext` holds research, design, roadmap and decisions. Proposed sibling repositories: `colorandcontext-core`, a standalone TypeScript/pnpm monorepo; and `colorandcontext-website`, the private WordPress delivery adapter. Atlas content and integrations may later split out. Human-facing brand is **Color & Context**; canonical domain **colorandcontext.com**. Repository slugs and package namespace remain subject to availability.
 
 ## Core modules
 - core: types, validation, serialization
@@ -19,4 +19,4 @@ Dependencies point toward the numerical core. Keep scene, mathematical and displ
 
 Website: custom PHP theme/content plugin, server-rendered HTML, cached delivery, static specimen fallback and selectively loaded components. See ADR 002 and STYLEGUIDE.md. Scientific content remains portable.
 
-Testing: reference vectors, seeded tests, round trips, gamut invariants, transformation residuals, integration contracts and visual regression. Empirical validation is distinct from numerical correctness. License, namespace and hosting pending.
+Testing: reference vectors, seeded tests, round trips, gamut invariants, transformation residuals, integration contracts and visual regression. Empirical validation is distinct from numerical correctness. License, package namespace and hosting pending.
