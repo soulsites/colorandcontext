@@ -1,11 +1,15 @@
-# ADR 001 — Static-first content and rendering
+# ADR 001 — Static-first content and rendering (superseded)
 
-Status: proposed technical decision pending maintainer confirmation.
+Status: **superseded by ADR 002**. Historical proposal retained for decision traceability, not the current implementation plan.
 
-Use Astro, TypeScript, pnpm workspaces, Vite, Three.js and Vitest. No WordPress or headless WordPress. Astro static HTML for Atlas, editorial pages and tool landing pages; isolated interactive components loaded on demand. Optional Svelte for complex tools only if justified. Content collections with validated MDX, JSON and YAML in Git; build-time loaders abstract source so a Git-based editor (e.g. Keystatic) or headless CMS can be added later. No initial database. PostgreSQL only when accounts, saved projects or consented research require persistence. Keep API/MCP and mathematical packages independent of site runtime. CDN hosting provider TBD.
+The earlier proposal favored Astro, TypeScript, content collections and static HTML without WordPress. The maintainer subsequently chose WordPress as the editorial/delivery layer while preserving an independent mathematical engine. Do not implement the Astro-only architecture based on this ADR.
 
-Content schema: stable ID, slug, locale, title, description, category, dates, authors, citations, related IDs, specimen ID, scientific parameters and review status. Validate references and unique IDs at build. Use semantic URLs, canonical, sitemap, robots, hreflang when translations exist, Open Graph and appropriate JSON-LD. Full meaningful HTML without JS; accessible static specimen previews. Static search index (Pagefind candidate). Git review for editorial and scientific changes.
+Retained requirements for Color & Context:
+- Strong semantic HTML, canonical URLs, sitemap, robots, hreflang where translated, Open Graph and appropriate JSON-LD.
+- Accessible static previews and meaningful content without client-side JavaScript.
+- Explicit content metadata: stable ID, slug, locale, title, description, authors, citations, related IDs, scientific parameters, review status.
+- Performance goals (targets, not measurements): p75 LCP <=1.5s, INP <=150ms, CLS <=0.05; initial Atlas route JavaScript target <=30 KiB compressed excluding deferred specimen code.
+- Reserved viewport dimensions, local subset fonts, optimized posters, lazy-loaded 3D, offscreen pause, reduced motion, workers for expensive calculations; Lighthouse CI and real-user metrics when available.
+- Scientific content remains versioned and portable; user accounts, saved projects or research participant data require explicit privacy and persistence decisions.
 
-Performance targets (not measurements): p75 LCP <=1.5s, INP <=150ms, CLS <=0.05; initial Atlas route JS target <=30 KiB compressed excluding deferred specimen code. Reserve viewport dimensions, local subset fonts, optimized posters, lazy load 3D, pause offscreen, reduced motion, workers for expensive calculations. Lighthouse CI and real-user metrics when available. No ranking guarantees. Official references: https://docs.astro.build/en/concepts/islands/ and https://docs.astro.build/guides/content-collections/ .
-
-Tradeoffs: Git editorial workflow initially technical; builds needed for content changes; static hosting does not replace dynamic API infrastructure. Revisit when actual editorial or persistence needs arise.
+See [ADR 002](002-wordpress-and-development-flow.md) for accepted implementation and repository flow.
