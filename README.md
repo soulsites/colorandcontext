@@ -13,13 +13,13 @@ Investigate which aesthetic relationships between colors can be formalized and w
 - **Atlas:** scientific foundations, historical theories and interactive comparisons.
 - **Studio:** compose, analyze and transform chromatic intervals and structures.
 - **Research:** reproducible experiments, competing models and human validation.
-- **Library:** independent TypeScript packages, and later Figma, REST and MCP adapters.
+- **Library:** independent native JavaScript ES modules, and later Figma, REST and MCP adapters.
 
 First release: color-space explorer, interval invariance laboratory and gamut-aware geometric composition tool. Distinguish distance, harmony, preference and accessibility.
 
 ## Repositories
-This is the public umbrella repository for research, design, roadmap and cross-repository decisions. The planned repositories are `colorandcontext-core` (portable algorithms and web components) and `colorandcontext-website` (WordPress theme/content adapter, initially private). Future atlas data or integrations may be separated only when necessary. These names are proposals; see [ADR 002](docs/decisions/002-wordpress-and-development-flow.md).
+This is the public umbrella repository for research, design, roadmap and cross-repository decisions. Active development takes place in `colorandcontext-plugin` (including portable packages); `colorandcontext-theme` handles presentation. The existing private `colorandcontext-core` repository receives tested, versioned exports for eventual public distribution. No build tool, local machine or additional server is required. See [ADR 003](docs/decisions/003-plugin-first-development.md).
 
 See [roadmap](ROADMAP.md), [architecture](docs/ARCHITECTURE.md), [research agenda](research/AGENDA.md), [bibliography](research/BIBLIOGRAPHY.md), [styleguide](docs/STYLEGUIDE.md) and [agent instructions](AGENTS.md).
 
-Status: planning, no executable implementation yet. Scientific core independent of WordPress; website uses WordPress per ADR 002. Domain registered by the project owner. Open-source license and package namespace pending.
+Status: planning, no executable implementation yet. Scientific core independent of WordPress; website uses WordPress per ADR 003. Domain registered by the project owner. Open-source license and package namespace pending.
