@@ -1,6 +1,6 @@
 # ADR 002 — Color & Context WordPress delivery and repository boundaries
 
-Status: **accepted**. Custom WordPress delivery, multi-repository strategy and release-oriented workflow approved by maintainer. Supersedes ADR 001's Astro-only recommendation. Retain its SEO and performance goals.
+Status: **partially superseded by ADR 003** (plugin-first development, repository boundaries and release workflow). Historical decision retained. Custom WordPress delivery, multi-repository strategy and release-oriented workflow approved by maintainer. Supersedes ADR 001's Astro-only recommendation. Retain its SEO and performance goals.
 
 ## Identity
 Brand: **Color & Context**. Canonical domain: **colorandcontext.com** (registered by maintainer). Umbrella repository: **soulsites/colorandcontext**, renamed from TheColorProject. Technical repository slugs below are proposals, not yet created.
@@ -8,7 +8,7 @@ Brand: **Color & Context**. Canonical domain: **colorandcontext.com** (registere
 ## Architecture
 WordPress is a delivery and editorial adapter, not a dependency of the scientific engine. Custom PHP theme and content plugin; no page builder. Server-rendered HTML, full-page caching/CDN, selective loading of locally built web components, static specimen fallbacks, Pixelmate and optional analytics/SEO plugins. Preserve independent TypeScript packages and scientific tests.
 
-## Approved boundaries and proposed names
+## Historical boundaries and proposed names
 - `colorandcontext`: public umbrella documentation, research, brand, design and cross-project planning, **already exists**.
 - `colorandcontext-core`: TypeScript/pnpm monorepo for numerical packages, generators, visualization, web components, design tokens, playground and documentation. Start here.
 - `colorandcontext-website`: private WordPress theme/content plugin, templates and deployment configuration. Start here alongside core.
