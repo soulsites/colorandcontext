@@ -1,7 +1,7 @@
-# Roadmap
+# Color & Context · Roadmap
 
 ## Phase 0 — Foundation
-Independent TypeScript/pnpm core, Vite, Vitest, CI, reference fixtures, explicit white points, gamut and units. Separate website repository per ADR 002. Finalize brand and license before public distribution.
+Independent TypeScript/pnpm core, Vite, Vitest, CI, reference fixtures, explicit white points, gamut and units. Separate website repository per ADR 002. Brand **Color & Context** and domain **colorandcontext.com** selected. Decide an explicit license and package namespace before public software distribution.
 
 ## Phase 1 — Interval laboratory
 Compare CIELAB/Delta E76, CIEDE2000, OKLab and CAM16-UCS. Build interactive 3D gamut and pair interval explorer with rotation, translation, scale and gamut constraints. Implement published harmony baselines where formulas and licenses permit. Label predictions and hypotheses separately.
