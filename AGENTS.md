@@ -11,3 +11,4 @@
 - Do not modify ColorGen. Do not rename or transfer repositories, select a license, or publish packages without maintainer approval.
 - Do not deploy services or collect participant data without maintainer approval.
 - Record assumptions, test results and limitations in every substantial change.
+- Read HANDOFF.md for implementation milestones and repository entry points. ADR 003 takes precedence over earlier decisions. WP Git Installer is maintained separately; do not modify it as part of this project.
